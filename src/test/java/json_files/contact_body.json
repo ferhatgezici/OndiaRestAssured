@@ -1,0 +1,13 @@
+{
+  "firstName": "John",
+  "lastName": "Doe",
+  "birthdate": "2000-05-15",
+  "email": "mymail@gmail.com",
+  "phone": "123456789",
+  "street1": "Street1",
+  "street2": "Street2",
+  "city": "New York",
+  "stateProvince": "New York",
+  "postalCode": "1234",
+  "country": "USA"
+}
